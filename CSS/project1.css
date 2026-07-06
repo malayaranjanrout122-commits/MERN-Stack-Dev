@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    border: 6px solid black;
+}
+
+.content{
+    margin: 30px;
+}
+.top_section{
+    display: flex;
+    justify-content: space-between;
+}
+p{
+    color: red;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

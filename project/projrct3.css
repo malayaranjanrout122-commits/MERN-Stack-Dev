@@ -1,0 +1,63 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    min-height:900px auto;
+}
+.hero{
+    background:url(/A._P._J._Abdul_Kalam.jpg) no-repeat center;
+    background-size: cover;
+    height: 500px;
+    position: relative;
+}
+.first{
+    position: absolute;
+    top: 70px;
+    left: 120px;
+}
+.first h2{
+    font-size: 32px;
+    font-weight: 300;
+}
+.first span{
+    font-size: 24px;
+}
+.first h1{
+    font-size:50px;
+    margin-top: 10px;
+
+}
+.banner{
+    background-color: black;
+    color: azure;
+    text-align: center;
+    padding: 30px;
+}
+.banner h2{
+    font-size: 40px;
+    font-weight: 300;
+}
+.banner span{
+    font-size: 60px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 60px;
+    flex-wrap: wrap;
+    
+}
+.card{
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}

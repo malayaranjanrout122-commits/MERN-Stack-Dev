@@ -1,0 +1,1 @@
+let object=`the cost of the ${obj.item} is ${obj.price}`

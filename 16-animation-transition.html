@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation transition</title>
+    <style>
+        div{
+            height: 200px;
+            width: 200px;
+            background-color: brown;
+            border: 2px dashed blue;
+            margin: 100px;
+            /* transition: all; */
+            /* transition-duration: 5s; */
+            /* transition-timing-function: steps(3); */
+            /* transition-timing-function: ease-in;   */
+            /* first slow then first */ 
+             /* transition-timing-function: ease-out;   */
+             /* first fast then slow */
+              /* transition-timing-function: ease-in-out;  */
+               /*slow-fast-slow  */
+                /* transition-timing-function: linear; 
+                transition-delay: 4s;  */
+                transition: all 5s steps(3) 3s;
+        }
+        div:hover{
+            background-color:blue;
+            color: bisque;
+            font-size: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div>VIRAT KOHLI 18</div>
+</body>
+</html>

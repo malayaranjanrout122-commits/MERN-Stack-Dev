@@ -1,0 +1,15 @@
+.para{
+    height: 200px;
+    width: 300px;
+    background-color:dodgerblue;
+    color: bisque;
+    border: 2px solid black;
+}
+/* #btn2{
+    padding: 5x 15px;
+    background-color: lightgreen;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    margin: 100px;
+} */

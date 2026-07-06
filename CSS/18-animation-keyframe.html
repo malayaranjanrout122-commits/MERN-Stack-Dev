@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Document</title>
+    <style>
+        .container{
+            height: 300px;
+            width: 300px;
+            border: 2px solid red;
+            margin: 200px;
+            border-radius: 50%;
+            animation: orbit 3s linear infinite;
+        }
+        .box
+        {
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            border-radius: 50%;
+            
+            /* transition:all 2s ease-in;
+            animation-name: spinScale;
+            animation-duration: 5s;
+            /* animation-delay: 3s; */
+            /* animation-iteration-count: infinite;
+            animation-direction: reverse;
+            animation-fill-mode: forwards;
+            animation-play-state:running;  */
+        }
+        /* .box:hover{
+            transform: rotate(4500deg);
+        } */
+         @keyframes orbit {
+            from{
+                 transform:rotate(0deg);
+
+            }
+            to{
+                transform:rotate(360deg);
+            }
+            
+         }
+         @keyframes spinScale{
+            0%,100%{
+                transform: translate(0,0);
+            }
+            25%
+            {
+                 transform: translate(200px,0); 
+            }
+            50%{
+                 transform: translate(200px,200px);
+            }
+            75%{
+                 transform: translate(0,200px);
+            }
+            /* 100%{
+                 transform: translate(0,0);
+            } */
+         }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+    </div>
+</body>
+</html>
