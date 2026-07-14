@@ -712,7 +712,7 @@ escape symbol in string:-
 
 Array in js:-
 
--> array is a collection of items .
+-> array is a collection of similar items .
 
 -> ex- arr=["iron man","bat man","spyder man"]
 
@@ -910,7 +910,7 @@ Event in javascript:-
 
 -> some famous events are:-
 
-1.mouse Events(click,dbClick,onmouseover)
+1.mouse Events(onclick,ondbclick,onmouseover)
 
 2.keyboard Events(keypress,keyUp,keyDown)
 
@@ -940,3 +940,191 @@ node.event = (e) =>{
 -> in methods youn can get -> e.target,e.type etc...
 
 practice task:-
+
+synchronous in js:-
+
+Synchronous :-
+- it means the code runs in a particular sequence of instruction give in the program.
+- Each instruction waits for the privious instruction to complete it's execution.
+ex.
+console.log("one")
+console.log("two")
+console.log("three")
+
+output -> one two three
+
+Asynchronous :-
+
+-> due to synchronous programming ,sometimes imp instruction get blocked due to some privious instruction ,which causes delay in the UI.
+
+-> asynchronous code execution allows to execute next instruction immedeately and doesnot block the flow.
+
+ex.
+console.log("one")
+console.log("two")
+setTimeout(()=>{
+   console.log("three)
+},4000)
+console.log("four")
+console.log("five")
+o/p-> 1,2,4,5,....3
+
+callback in javascript:-
+
+-> a callback function which passed as an argument of another function.
+
+ callback hell:-
+ -> it is a nested callback stacked below one after another forming a pyramid structure.
+
+ -> this style of prograaming becomes difficult to understand and manage.
+
+ promise in js:-
+
+ -> it is a solution of callback hell .
+
+ syntax:-
+ let promise=new Promise(resolve,reject)=>{
+   //statemnt
+ }
+
+-> a javascript promise object can  be -
+
+1.pending - the result is undefined
+
+2.resolved - the result is a value(fullfilled)
+
+3.reject -> the result is an error
+
+-> promise.then((res)=>{
+
+})
+
+-> promise.catch((err)=>{
+
+})
+
+Async and Await in js:-
+
+-> async function always return  a promise .
+
+syntax - 
+
+async function myFun(){
+
+}
+
+note -
+await pause the execution of its surrounding async function untill the promise is settled
+
+ex-
+
+
+API handling/fetch API:-
+
+-> the fetch API provides an interface for fetching data.
+
+-> it uses request and response object.
+
+-> the Factch() method is used to fetch a data.
+
+syntax:-
+
+let demo=fetch(url)
+
+statuscode of Node js:-
+
+- 200 ->ok
+- 201 ->created
+- 202 ->accepted
+- 300 ->multiple choice
+- 302 ->found
+- 400 -> bad request
+- 402 -> payment required
+- 404 -> not found
+- 406 -> not accept
+- 408 -> request timeout
+- 500 -> internal server error
+- 502 -> bad gateway
+- 504 -> gateway timeout
+
+
+react JS:-
+
+-> react js is a frontend js library.
+
+->react was developed by facebook by software engineering jordan walke.
+
+-> react is also known as react js or ReactJS.
+
+-> basically react is a tool for building UI components.
+
+NPX :-
+-> NPX Stands for node package execute.
+
+-> purpose - it is an npm package runner bundled automatically with npm.
+
+-> function - it allows you to run and execute javascript package directly from the npm, without needing to install them permanently.
+
+-> storage - it download the package to temporary cache memory, execute the command and clear it up right after.
+
+NPM :-
+
+-> npm stands for node package manager.
+
+-> purpose - it is the default package manager for node js.
+
+-> function - it installs, updates and deletes js packages and dependencies for our project.
+
+-> storage - it saves package permanently either locally inside our project's "node modules " folder or globally on our system.
+
+React js history:-
+
+-> latest nversion of react js is 19.2.7  .
+
+-> initial release to the public was in july 2013.
+
+-> react Js was 1st used in 2011 for facebook's newsfeed features.
+
+-> initialy react gained lots of hate for the mix of js+html , but in later stage or now these days 45% of software developer used react js as the core library for software development.
+
+-> "jsx" is the extention of react js.
+
+-> jsx stands for javascript xML means js+html.
+-------------------------------------------------------------------------------------------------------------
+when  u r installing react ,it will have multiple way to install and setup but there are 2 common way that we are using react js is -
+
+1.CRA (CREATE-REACT-APP)
+
+2.VITE(fastest)
+
+file structure of a react js folder ->
+
+1.README.md ->
+
+-> we will use reade.md for write some description or outline of our project.
+
+2.package.json-> 
+
+-> it will keep scripts,versions details and dependency of our project.
+
+3. package-lock.json->
+
+-> it basically store dependecy of package.json file.
+
+4. .gitignore->
+
+-> files and folder ignored by git tracking....
+
+5.src(source folder) ->
+
+-> it is the main source folder where we can create file and write code in it.
+
+6.public ->
+  public is used to take our website logo that show publically and wee can store images and videos in that public folder by creating separate separate folder.
+
+7. node_modules -> 
+
+auto manages  external dependecies that need for eecute the project and we can say it is the god father.
+
+react boiler print code - RAFCE - REACT ARROW FUNCTIONAL COMPONENT EXPRESSION
+                          RFCE - REACT FUNCTIONAL COMPONENT EXPRESSION
