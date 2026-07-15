@@ -1124,7 +1124,7 @@ file structure of a react js folder ->
 
 7. node_modules -> 
 
-auto manages  external dependecies that need for eecute the project and we can say it is the god father.
+auto manages  external dependecies that need for execute the project and we can say it is the god father.
 
 react boiler print code - RAFCE - REACT ARROW FUNCTIONAL COMPONENT EXPRESSION
                           RFCE - REACT FUNCTIONAL COMPONENT EXPRESSION
