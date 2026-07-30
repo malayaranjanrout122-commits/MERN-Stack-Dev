@@ -1,0 +1,23 @@
+#nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    color: blue;
+    background-color:cornsilk;
+}
+.first h1{
+    color:chartreuse;
+    text-transform: capitalize;
+    text-decoration: double;
+    text-shadow: 10px;
+}
+.second h4{
+    color: brown;
+    font-family: fantasy;
+}
+.heading{
+    color: darkblue;
+}
+.para{
+    color:deeppink
+}
